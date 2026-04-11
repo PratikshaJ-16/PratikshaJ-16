@@ -1,12 +1,24 @@
 # Hey there 👋
 
-I'm Pratiksha, a software developer passionate about building impactful and scalable applications.
+I'm Pratiksha, a frontend-focused software developer building scalable and AI-driven applications.
 
 I primarily work on **frontend development**, creating modern and intuitive user interfaces using React and Next.js. Alongside this, I enjoy exploring **AI-driven applications** and building systems that solve real-world problems.
 
 I’ve worked on projects ranging from an **AI music generation platform** to a **Kubernetes-based workload scheduler**, focusing on performance, scalability, and clean design.
 
 This profile showcases my projects, experiments, and continuous learning journey 🚀
+
+---
+
+## 🔥 Featured Project
+
+### 🎵 EchoGen — AI Music Generation Platform
+Built an AI-powered platform that generates music from text prompts.
+
+- FastAPI backend with serverless GPU  
+- React + Next.js frontend  
+- AWS S3 for storage  
+- Scalable and secure architecture
 
 ---
 
@@ -25,6 +37,9 @@ This profile showcases my projects, experiments, and continuous learning journey
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=PratikshaJ-16&show_icons=true&theme=tokyonight" />
   <img src="https://streak-stats.demolab.com?user=PratikshaJ-16&theme=tokyonight" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PratikshaJ-16&layout=compact&theme=tokyonight" />
 </p>
 
