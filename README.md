@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hey there 👋
 
-<!--
-**PratikshaJ-16/PratikshaJ-16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Pratiksha, a software developer passionate about building impactful and scalable applications.
 
-Here are some ideas to get you started:
+I primarily work on **frontend development**, creating modern and intuitive user interfaces using React and Next.js. Alongside this, I enjoy exploring **AI-driven applications** and building systems that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’ve worked on projects ranging from an **AI music generation platform** to a **Kubernetes-based workload scheduler**, focusing on performance, scalability, and clean design.
+
+This profile showcases my projects, experiments, and continuous learning journey 🚀
+
+---
+
+## 🚀 Tech Stack
+
+- **Frontend:** React.js, Next.js, HTML, CSS, Tailwind  
+- **Backend:** FastAPI, Node.js, REST APIs  
+- **Databases:** PostgreSQL, MongoDB, MySQL  
+- **Tools & Cloud:** AWS S3, Docker, Kubernetes, Git  
+- **Core:** Data Structures & Algorithms, OS, DBMS, OOP  
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=PratikshaJ-16&show_icons=true&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=PratikshaJ-16&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PratikshaJ-16&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 💡 What I’m Exploring
+
+- AI-powered applications 🤖  
+- Scalable system design ⚙️  
+- Cloud & distributed systems ☁️  
+
+---
+
+## 🏆 Achievements
+
+- 🥇 Flipkart GRiD 7.0 — National Semi-Finalist  
+- 🧠 Solved 200+ problems on LeetCode  
+
+---
+
+## 🎨 A Bit About Me
+
+- ✏️ I enjoy **sketching and painting**  
+- 🍳 Love **cooking and trying new recipes**  
+- 🌱 Always learning and building  
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/pratiksha-janbandhu  
+- Email: janbandhupratiksha16@gmail.com  
+
+---
+
+⭐ *“Always building, always improving.”*
+
