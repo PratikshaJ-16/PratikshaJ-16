@@ -21,3 +21,4 @@ Docker • Kubernetes • AWS
 
 LinkedIn: https://linkedin.com/in/pratiksha-janbandhu  
 Email: janbandhupratiksha16@gmail.com  
+Portfolio: https://pratiksha-portfolio-beta.vercel.app/
